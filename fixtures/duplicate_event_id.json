@@ -1,0 +1,41 @@
+{
+  "name": "duplicate_event_id",
+  "events": [
+    {
+      "event_id": "fixture-duplicate-20260816-cs",
+      "source": "crowdstrike",
+      "timestamp": "2026-08-16T05:00:00Z",
+      "endpoint_id": "fixture-duplicate-endpoint-20260816",
+      "threat_category": "ransomware-idem-check",
+      "confidence_score": 0.82,
+      "evidence": {
+        "indicator": "idem-check.exe",
+        "verdict": "suspicious"
+      },
+      "event_type": "detection"
+    },
+    {
+      "event_id": "fixture-duplicate-20260816-cs",
+      "source": "crowdstrike",
+      "timestamp": "2026-08-16T05:00:00Z",
+      "endpoint_id": "fixture-duplicate-endpoint-20260816",
+      "threat_category": "ransomware-idem-check",
+      "confidence_score": 0.82,
+      "evidence": {
+        "indicator": "idem-check.exe",
+        "verdict": "suspicious"
+      },
+      "event_type": "detection"
+    }
+  ],
+  "expected": {
+    "http_statuses": [
+      200,
+      409
+    ],
+    "replay_statuses": [
+      "already_processed",
+      "already_processed"
+    ]
+  }
+}

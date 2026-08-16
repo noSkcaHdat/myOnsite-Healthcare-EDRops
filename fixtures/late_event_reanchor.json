@@ -1,0 +1,53 @@
+{
+  "name": "late_event_reanchor",
+  "events": [
+    {
+      "event_id": "fixture-reanchor-20260816-cs",
+      "source": "crowdstrike",
+      "timestamp": "2026-08-16T04:30:00Z",
+      "endpoint_id": "fixture-reanchor-endpoint-20260816",
+      "threat_category": "credential-theft-phase5-audit",
+      "confidence_score": 0.76,
+      "evidence": {
+        "process_name": "audit-fixture.exe",
+        "verdict": "suspicious"
+      },
+      "event_type": "process_start"
+    },
+    {
+      "event_id": "fixture-reanchor-20260816-def",
+      "source": "defender",
+      "timestamp": "2026-08-16T04:32:00Z",
+      "endpoint_id": "fixture-reanchor-endpoint-20260816",
+      "threat_category": "credential-theft-phase5-audit",
+      "confidence_score": 0.76,
+      "evidence": {
+        "process_name": "audit-fixture.exe",
+        "verdict": "malicious"
+      },
+      "event_type": "process_start"
+    },
+    {
+      "event_id": "fixture-reanchor-20260816-s1-late",
+      "source": "sentinelone",
+      "timestamp": "2026-08-16T04:25:00Z",
+      "endpoint_id": "fixture-reanchor-endpoint-20260816",
+      "threat_category": "credential-theft-phase5-audit",
+      "confidence_score": 0.93,
+      "evidence": {
+        "hash": "late-anchor-hash",
+        "process_name": "audit-fixture.exe"
+      },
+      "event_type": "file_write"
+    }
+  ],
+  "expected": {
+    "http_statuses": [
+      200,
+      200,
+      200
+    ],
+    "resolved_by_source": "sentinelone",
+    "superseded_conflict_id_present": true
+  }
+}

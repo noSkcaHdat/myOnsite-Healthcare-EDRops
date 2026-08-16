@@ -1,0 +1,39 @@
+{
+  "name": "out_of_order_arrival",
+  "events": [
+    {
+      "event_id": "fixture-out-of-order-20260816-def",
+      "source": "defender",
+      "timestamp": "2026-08-16T05:02:00Z",
+      "endpoint_id": "fixture-out-of-order-endpoint-20260816",
+      "threat_category": "ransomware-idem-check",
+      "confidence_score": 0.82,
+      "evidence": {
+        "indicator": "idem-check.exe",
+        "verdict": "malicious"
+      },
+      "event_type": "detection"
+    },
+    {
+      "event_id": "fixture-out-of-order-20260816-cs",
+      "source": "crowdstrike",
+      "timestamp": "2026-08-16T05:00:00Z",
+      "endpoint_id": "fixture-out-of-order-endpoint-20260816",
+      "threat_category": "ransomware-idem-check",
+      "confidence_score": 0.82,
+      "evidence": {
+        "indicator": "idem-check.exe",
+        "verdict": "suspicious"
+      },
+      "event_type": "detection"
+    }
+  ],
+  "expected": {
+    "http_statuses": [
+      200,
+      200
+    ],
+    "resolved_by_source": "defender",
+    "out_of_order_arrival": true
+  }
+}
